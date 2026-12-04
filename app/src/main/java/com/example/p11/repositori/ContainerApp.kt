@@ -40,7 +40,7 @@ class DefaultContainerApp : ContainerApp {
     }
 
     override val repositoriDataSiswa: RepositoriDataSiswa by lazy {
-        JaringanRepositoryDataSiswa(retrofitService) }
+        JaringanRepositoriDataSiswa(retrofitService) }
 }
 
 class AplikasiDataSiswa : Application() {
